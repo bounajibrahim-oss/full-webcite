@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMT Gear | Équipement Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">ehei <span>shop</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#catalog">Boutique</a></li>
+        </ul>
+        <div class="cart-toggle" id="cart-open-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-badge" id="cart-badge">0</span>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>L'Équipement Pro.</h1>
+            <p>Conçu pour la performance absolue. Pensé pour les professionnels.</p>
+        </div>
+    </section>
+
+    <main id="catalog" class="catalog-section">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Tout voir</button>
+            <button class="filter-btn" data-filter="mac">Connectivité Mac</button>
+            <button class="filter-btn" data-filter="peripheriques">Périphériques</button>
+            <button class="filter-btn" data-filter="affichage">Affichage</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <article class="product-card" data-category="peripheriques">
+                <a href="product-keyboard.html" class="card-link-wrapper">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&q=80" alt="Clavier Mécanique">
+                    </div>
+                    <div class="card-content">
+                        <h3>Clavier Apex Pro</h3>
+                        <p class="desc">Switches linéaires analogiques. La vitesse pure.</p>
+                    </div>
+                </a>
+                <div class="card-footer">
+                    <span class="price">149.99 €</span>
+                    <button class="add-btn" data-id="kb_apex" data-title="Clavier Apex Pro" data-price="149.99">Ajouter</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="mac">
+                <a href="product-hub.html" class="card-link-wrapper">
+                    <div class="img-container">
+                        <img src="data:image/jpeg;base64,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" alt="Hub USB-C">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hub USB-C Thunderbolt 4</h3>
+                        <p class="desc">Bande passante maximale, optimisé pour puce M1/M2.</p>
+                    </div>
+                </a>
+                <div class="card-footer">
+                    <span class="price">65.00 €</span>
+                    <button class="add-btn" data-id="hub_tb4" data-title="Hub USB-C TB4" data-price="65.00">Ajouter</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="affichage">
+                <a href="product-monitor.html" class="card-link-wrapper">
+                    <div class="img-container">
+                        <img src="https://setupgame.ma/wp-content/uploads/2024/06/Millenium-MD34-Pro-2-34-144Hz-Curved-WQHD-Setup-Game.jpg" alt="Moniteur">
+                    </div>
+                    <div class="card-content">
+                        <h3>Écran Studio 34" Mini-LED</h3>
+                        <p class="desc">Précision colorimétrique absolue pour le code et l'image.</p>
+                    </div>
+                </a>
+                <div class="card-footer">
+                    <span class="price">499.99 €</span>
+                    <button class="add-btn" data-id="mon_34curved" data-title="Écran Studio 34" data-price="499.99">Ajouter</button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="peripheriques">
+                <a href="product-mouse.html" class="card-link-wrapper">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&q=80" alt="Souris">
+                    </div>
+                    <div class="card-content">
+                        <h3>Souris Magic Pro</h3>
+                        <p class="desc">Ergonomie sculptée et capteur laser ultra-précis.</p>
+                    </div>
+                </a>
+                <div class="card-footer">
+                    <span class="price">89.90 €</span>
+                    <button class="add-btn" data-id="mouse_profit" data-title="Souris Magic Pro" data-price="89.90">Ajouter</button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header"><h2>Votre Équipement</h2><button class="close-cart" id="cart-close-btn">&times;</button></div>
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-footer"><div class="total-row"><span>Total :</span><span id="cart-total" class="total-price">0.00 €</span></div><button class="checkout-btn">Commander</button></div>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>

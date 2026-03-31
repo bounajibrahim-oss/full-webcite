@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clavier Apex Pro | LMT Gear</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">LMT <span>GEAR</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#catalog">Catalogue</a></li>
+        </ul>
+        <div class="cart-toggle" id="cart-open-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-badge" id="cart-badge">0</span>
+        </div>
+    </header>
+
+    <main class="product-page-section">
+        
+        <div class="product-gallery">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=1200" alt="Clavier Apex Pro" id="main-image">
+            <div class="thumbnail-list">
+                <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=400" alt="Vue principale" class="thumbnail active">
+            </div>
+        </div>
+
+        <div class="product-details">
+            <h1 class="product-title">Clavier Apex Pro Analogique</h1>
+            
+            <p id="product-page-price" data-raw-price="149.99">149.99 €</p>
+            
+            <p class="product-description">
+                Passez à la vitesse supérieure avec le clavier le plus rapide au monde. Équipé de switches OmniPoint 2.0 analogiques, chaque touche peut être ajustée pour une réactivité extrême ou une frappe précise. Châssis en aluminium de qualité aéronautique pour une durabilité maximale.
+            </p>
+
+            <form id="product-form" data-product-id="kb_apex">
+                
+                <div class="form-group">
+                    <label for="product-variant">Type de Switch</label>
+                    <select id="product-variant" name="variant" required>
+                        <option value="OmniPoint 2.0 (Réglable)">OmniPoint 2.0 (Réglable)</option>
+                        <option value="Red Linear (Silencieux)">Red Linear (Silencieux)</option>
+                        <option value="Blue Clicky (Tactile)">Blue Clicky (Tactile)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantité</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                </div>
+
+                <button type="submit" class="page-submit-btn">Ajouter à l'équipement</button>
+            </form>
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Votre Équipement</h2>
+            <button class="close-cart" id="cart-close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="total-row"><span>Total :</span><span id="cart-total" class="total-price">0.00 €</span></div>
+            <button class="checkout-btn">Commander</button>
+        </div>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>
